@@ -1,0 +1,4 @@
+pygame
+mido
+python-rtmidi
+FreeSimpleGUI
